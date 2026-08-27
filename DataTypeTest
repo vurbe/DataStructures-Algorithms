@@ -1,0 +1,48 @@
+#include <stdio.h>
+
+int main() {
+  printf("Enter an n value for n!\n");
+  
+  int n;
+  
+  scanf("%d\n", n);
+  
+  int num = 1;
+  float numf = 1;
+  double numd = 1;
+  
+  for (int i=1; i < n; i++) {
+  	num = num * i;
+    numf = numf *i;
+    numd = numd *i;
+    
+  }
+  
+  printf("The Int number is %d\n",num);
+  printf("The Float number is %f\n",numf);
+    printf("The Double number is %1f\n",numd);
+  
+  if (num % 10 > 0){
+  
+  printf("The Int number has overflowed!\n");
+  
+  }
+  
+  int intFtest = numf/10;
+  
+  if ( numf/10 != intFtest ){
+  
+  printf("The Float number has overflowed!\n");
+  
+  }
+  
+  int intDtest = numd/10;
+  
+  if ( numd/10 != intDtest ){
+  
+  printf("The Float number has overflowed!\n");
+  
+  }
+  
+  return 0;
+}
